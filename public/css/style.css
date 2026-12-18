@@ -1,0 +1,88 @@
+.navbar{
+    height: 5rem;
+     
+}
+body{
+    background-color: rgb(255, 253, 253) !important;
+    
+}
+.nav-link{
+    color: #222222;
+    
+}
+
+.fa-location-pin{
+color: red;
+font-size: 2rem;
+}
+.f-info-links a{
+    text-decoration:none;
+    color: #222222;
+    font-size: 1.2rem;
+}
+.f-info-links{
+    width:100%;
+    
+    
+}
+.f-info{
+font-size: 1.2rem;
+}
+.f-info i{
+margin-right: 1rem;
+
+}
+    .f-info-socials{
+        width: 100%;
+        
+    }
+
+
+.f-info-links a:hover{
+    text-decoration:underline;
+    
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color: rgb(207, 207, 207);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+/* cards */
+.card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}
+.listing-links{
+    text-decoration: none;
+}
+
+/* hover card */
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity :0.2;
+    background-color: white;
+}
