@@ -4,7 +4,7 @@
   <div class="col-8 offset-2">
     <h3>Edit Your Listing</h3>
 
-    <form method="POST" action="/listings/<%= listing._id %>?_method=PUT">
+    <form method="POST" action="/listings/<%= listing._id %>?_method=PUT" class="row g-3 needs-validation" novalidate>
       <div class="mb-3">
         <label for="title" class="form-label">Title</label>
         <input
@@ -15,6 +15,12 @@
           class="form-control"
           required
         />
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Title.
+    </div>
       </div>
 
       <div class="mb-3">
@@ -27,6 +33,12 @@
           rows="3"
           required
         ><%= listing.description %></textarea>
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Description.
+    </div>
       </div>
 
       <div class="mb-3">
@@ -39,6 +51,12 @@
           class="form-control"
           required
         />
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid  description.
+    </div>
       </div>
 
       <div class="row">
@@ -52,6 +70,12 @@
             class="form-control"
             required
           />
+           <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid title.
+    </div>
         </div>
 
         <div class="mb-3 col-md-8">
@@ -64,6 +88,12 @@
             class="form-control"
             required
           />
+           <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Country.
+    </div>
         </div>
       </div>
 
@@ -77,6 +107,12 @@
           class="form-control"
           required
         />
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Location.
+    </div>
       </div>
 
       <button type="submit" class="btn btn-dark mt-3 mb-4">Save Changes</button>

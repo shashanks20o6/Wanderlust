@@ -4,7 +4,7 @@
   <div class="col-8 offset-2">
     <h3>Create a New Listing</h3>
 
-    <form method="POST" action="/listings">
+    <form method="POST" action="/listings" novalidate class="row g-3 needs-validation">
       <div class="mb-3">
         <label for="title" class="form-label">Title</label>
         <input
@@ -15,6 +15,12 @@
           class="form-control"
           required
         />
+        <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid title.
+    </div>
       </div>
 
       <div class="mb-3">
@@ -27,6 +33,12 @@
           rows="3"
           required
         ></textarea>
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid description.
+    </div>
       </div>
 
       <div class="mb-3">
@@ -38,6 +50,7 @@
           type="text"
           class="form-control"
         />
+        
       </div>
 
       <div class="row">
@@ -46,11 +59,17 @@
           <input
             id="price"
             name="listing[price]"
-            type="number"
+            
             placeholder="1200"
             class="form-control"
             required
           />
+           <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Price.
+    </div>
         </div>
 
         <div class="mb-3 col-md-8">
@@ -63,6 +82,12 @@
             class="form-control"
             required
           />
+           <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Country.
+    </div>
         </div>
       </div>
 
@@ -76,6 +101,12 @@
           class="form-control"
           required
         />
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+    <div  class="invalid-feedback">
+      Please provide a valid Location.
+    </div>
       </div>
 
       <button type="submit" class="btn btn-dark mt-3 mb-4">Add</button>
