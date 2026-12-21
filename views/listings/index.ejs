@@ -24,7 +24,7 @@
             <% for (let listing of allListings) { %>
                 <a href="/listings/<%=listing.id%>" class="listing-links">
                 <div class="col">
-                    <div class="card h-100">
+                    <div class="card h-100 listing-card">
                         <img src="<%= listing.image %>" class="card-img-top" style="height: 15rem; object-fit: cover;"
                             alt="<%= listing.title %>">
                             <div class="card-img-overlay"></div>
@@ -32,7 +32,7 @@
                             <h5 href="/listings/<%= listing.id %>" class="text-decoration-none text-dark fw-semibold">
                                 <%= listing.title %>
                             </h5><br>
-                            &#8377;<%= listing.price.toLocaleString("en-IN") %>
+                            &#8377;<%= listing.price.toLocaleString("en-IN") %>/night
                         </div>
                     </div>
                 </div>
